@@ -18,8 +18,6 @@ Organizing a large family function involves tracking dozens of bills, managing m
 
 ## 📸 Screenshots
 
-> **Note for GitHub:** Create a `screenshots/` folder in your repository root and save your three screenshots with the filenames shown below (`dashboard.jpg`, `history.jpg`, `report.jpg`) so they render automatically.
-
 | Live Expense Dashboard | Purchase History & Status Tracking |
 | :---: | :---: |
 | ![Live Expense Dashboard](screenshots/dashboard.png) | ![Purchase History](screenshots/history.png) |

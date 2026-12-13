@@ -1,6 +1,6 @@
 # Apps-Script-Event-Expense-Tracker
 
-A cloud-hosted, mobile-friendly bill and expense tracker built on **Google Sheets**, **Google Drive**, and **Google Apps Script**. Designed to manage purchases, receipts, and budgets for family functions—with a full management interface for the organizer and a secure, view-only live report link for family members.
+A cloud-hosted, mobile friendly bill and expense tracker built on **Google Sheets**, **Google Drive**, and **Google Apps Script**. Designed to manage purchases, receipts, and budgets for family functions—with a full management interface for the organizer and a secure, view-only live report link for family members.
 
 ## 📋 Table of Contents
 

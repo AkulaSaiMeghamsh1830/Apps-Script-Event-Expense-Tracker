@@ -1,5 +1,4 @@
 # Apps-Script-Event-Expense-Tracker
-# 🎉 Family Function Expense & Item Tracker
 
 A cloud-hosted, mobile-friendly bill and expense tracker built on **Google Sheets**, **Google Drive**, and **Google Apps Script**. Designed to manage purchases, receipts, and budgets for family functions—with a full management interface for the organizer and a secure, view-only live report link for family members.
 
@@ -23,11 +22,11 @@ Organizing a large family function involves tracking dozens of bills, managing m
 
 | Live Expense Dashboard | Purchase History & Status Tracking |
 | :---: | :---: |
-| ![Live Expense Dashboard](screenshots/dashboard.jpg) | ![Purchase History](screenshots/history.jpg) |
+| ![Live Expense Dashboard](screenshots/dashboard.png) | ![Purchase History](screenshots/history.png) |
 | *Real-time totals, receipt counts, and category/date breakdowns* | *Searchable bill cards with payment method, payer, and verification badges* |
 
 ### View-Only Family Report & Exports
-![Family Expense Report](screenshots/report.jpg)
+![Family Expense Report](screenshots/report.png)
 *Shareable read-only report featuring clickable receipt links and one-tap **PDF**, **Excel**, and **CSV** exports.*
 
 ## ✨ Key Features
